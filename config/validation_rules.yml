@@ -1,0 +1,53 @@
+required_columns:
+  - event_timestamp
+  - event_name
+  - event_id
+  - page_location
+  - page_type
+  - session_source
+  - session_medium
+  - utm_campaign
+  - item_id
+  - value
+  - currency
+  - is_conversion
+
+approved_events:
+  - page_view
+  - view_item
+  - add_to_cart
+  - begin_checkout
+  - purchase
+  - generate_lead
+
+allowed_page_types:
+  - home
+  - category
+  - product
+  - cart
+  - checkout
+  - confirmation
+  - lead
+  - account
+
+conversion_events:
+  - purchase
+  - generate_lead
+
+ecommerce_events:
+  view_item:
+    required_fields:
+      - item_id
+  add_to_cart:
+    required_fields:
+      - item_id
+  begin_checkout:
+    required_fields:
+      - item_id
+  purchase:
+    required_fields:
+      - item_id
+      - value
+      - currency
+
+utm_campaign_pattern: "^[a-z]{2}_[a-z0-9-]+_[0-9]{4}$"

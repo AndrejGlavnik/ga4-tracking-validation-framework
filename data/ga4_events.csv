@@ -1,0 +1,11 @@
+event_timestamp,event_name,event_id,page_location,page_type,session_source,session_medium,utm_campaign,item_id,value,currency,is_conversion
+2026-05-01T10:00:00,page_view,evt-001,https://example.com/,home,google,cpc,rs_spring_2026,,,EUR,false
+2026-05-01T10:01:00,view_item,evt-002,https://example.com/product/a,product,google,cpc,rs_spring_2026,SKU-100,,EUR,false
+2026-05-01T10:02:00,add_to_cart,evt-003,https://example.com/product/a,product,google,cpc,rs_spring_2026,,,EUR,false
+2026-05-01T10:04:00,purchase,evt-004,https://example.com/checkout,checkout,google,cpc,SpringPromo,SKU-100,,EUR,true
+2026-05-01T10:05:00,generate_lead,evt-005,https://example.com/contact,lead,newsletter,email,nl_may_2026,,0,EUR,true
+2026-05-01T10:06:00,sign_up,evt-006,https://example.com/account,account,direct,none,,,,,true
+2026-05-01T10:07:00,page_view,evt-007,https://example.com/category/coffee,,meta,paid_social,rs_spring_2026,,,EUR,false
+2026-05-01T10:08:00,video_start,evt-008,https://example.com/product/b,product,meta,paid_social,rs_spring_2026,SKU-200,,EUR,false
+2026-05-01T10:09:00,purchase,evt-004,https://example.com/confirmation,confirmation,google,cpc,rs_spring_2026,SKU-100,59.99,EUR,true
+2026-05-01T10:10:00,begin_checkout,evt-010,https://example.com/cart,cart,affiliate,,rs_partner_2026,SKU-200,,EUR,false
